@@ -1,0 +1,154 @@
+{
+  "name": "Crypto Queens Puzzle",
+  "short_name": "Crypto Queens",
+  "description": "The ultimate competitive 8-queens puzzle game with Farcaster integration, real-time multiplayer, and crypto rewards on BASE network.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a1f",
+  "theme_color": "#00f0ff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["games", "entertainment", "education"],
+  "icons": [
+    {
+      "src": "/icons/icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/desktop-1.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Game board with glassmorphism UI"
+    },
+    {
+      "src": "/screenshots/mobile-1.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Mobile game interface"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Play Easy Mode",
+      "short_name": "Easy",
+      "description": "Start a new easy difficulty game",
+      "url": "/?difficulty=easy",
+      "icons": [
+        {
+          "src": "/icons/shortcut-easy.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Play Medium Mode",
+      "short_name": "Medium",
+      "description": "Start a new medium difficulty game",
+      "url": "/?difficulty=medium",
+      "icons": [
+        {
+          "src": "/icons/shortcut-medium.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Leaderboard",
+      "short_name": "Leaderboard",
+      "description": "View global leaderboard",
+      "url": "/leaderboard",
+      "icons": [
+        {
+          "src": "/icons/shortcut-leaderboard.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Tournaments",
+      "short_name": "Tournaments",
+      "description": "View active tournaments",
+      "url": "/tournaments",
+      "icons": [
+        {
+          "src": "/icons/shortcut-tournaments.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  },
+  "handle_links": "preferred",
+  "capture_links": "new-client",
+  "file_handlers": [
+    {
+      "action": "/",
+      "accept": {
+        "application/json": [".json"]
+      }
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+cryptoqueens",
+      "url": "/?game=%s"
+    }
+  ]
+}

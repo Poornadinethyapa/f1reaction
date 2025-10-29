@@ -1,0 +1,51 @@
+{
+  "name": "crypto-queens-puzzle",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "deploy:contracts": "hardhat run scripts/deploy.ts --network base",
+    "test:contracts": "hardhat test"
+  },
+  "dependencies": {
+    "next": "^14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.5",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "tailwindcss": "^3.4.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "framer-motion": "^10.16.16",
+    "wagmi": "^2.0.0",
+    "viem": "^2.0.0",
+    "@rainbow-me/rainbowkit": "^1.3.0",
+    "farcaster-frames-sdk": "^1.0.0",
+    "lucide-react": "^0.303.0",
+    "clsx": "^2.0.0",
+    "class-variance-authority": "^0.7.0",
+    "sonner": "^1.3.1",
+    "zustand": "^4.4.7",
+    "socket.io-client": "^4.7.4",
+    "socket.io": "^4.7.4",
+    "next-pwa": "^5.6.0",
+    "workbox-webpack-plugin": "^7.0.0",
+    "sharp": "^0.33.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "eslint-config-next": "^14.0.4",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "hardhat": "^2.19.2",
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.1",
+    "dotenv": "^16.3.1"
+  }
+}
